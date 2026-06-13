@@ -1,0 +1,7 @@
+.vs/
+out/
+build/
+CMakeSettings.json
+CMakeUserPresets.json
+*.user
+*.VC.db
